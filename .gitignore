@@ -1,0 +1,10 @@
+# Archivos generados por Python — no van al repositorio
+__pycache__/
+*.pyc
+*.pyo
+
+# Reporte generado automáticamente — cada ejecución genera uno nuevo
+reporte.md
+
+# Variables de entorno (si en el futuro agregas API keys)
+.env
